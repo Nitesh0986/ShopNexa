@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopNexa | Modern E-Commerce Store</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+   <div class="nav-icons">
+
+    <a href="search.html">
+        <i class="fa-solid fa-magnifying-glass"></i>
+    </a>
+
+    <a href="cart.html" class="cart-icon">
+
+        <i class="fa-solid fa-cart-shopping"></i>
+
+        <span id="cartCount">0</span>
+
+    </a>
+
+</div>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="hero-left">
+
+            <span>NEW COLLECTION 2026</span>
+
+            <h1 id="heroTitle">
+                Discover Your Next Favorite Product
+            </h1>
+
+            <p id="heroDescription">
+                Premium quality products with modern design, fast delivery and amazing offers.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="products.html" class="btn-primary">
+                    Shop Now
+                </a>
+
+                <a href="about.html" class="btn-secondary">
+                    Learn More
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-right">
+
+    <img
+        id="heroImage"
+        src="images/hero-1.jpg"
+        alt="Hero Product">
+
+    <div class="slider-buttons">
+
+        <button id="prevBtn"></button>
+
+        <button id="nextBtn"></button>
+
+    </div>
+
+</div>
+
+    </section>
+
+    <!-- ================= CATEGORY ================= -->
+
+    <section class="category">
+
+        <div class="section-title">
+
+            <h2>Shop By Category</h2>
+
+            <p>Browse products by category.</p>
+
+        </div>
+
+        <div class="category-container">
+
+            <div class="category-card">
+
+                <i class="fa-solid fa-mobile-screen-button"></i>
+
+                <h3>Electronics</h3>
+
+            </div>
+
+            <div class="category-card">
+
+                <i class="fa-solid fa-shirt"></i>
+
+                <h3>Fashion</h3>
+
+            </div>
+
+            <div class="category-card">
+
+                <i class="fa-solid fa-couch"></i>
+
+                <h3>Furniture</h3>
+
+            </div>
+
+            <div class="category-card">
+
+                <i class="fa-solid fa-headphones"></i>
+
+                <h3>Accessories</h3>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= LATEST PRODUCTS ================= -->
+
+    <section class="products">
+
+        <div class="section-title">
+
+            <h2>Latest Products</h2>
+
+            <p>New arrivals specially selected for you.</p>
+
+        </div>
+
+        <div id="latestProducts" class="product-grid">
+
+            <!-- JavaScript will load products here -->
+
+        </div>
+
+    </section>
+
+    <!-- ================= FEATURES ================= -->
+
+    <section class="features">
+
+        <div class="feature">
+
+            <i class="fa-solid fa-truck-fast"></i>
+
+            <h3>Free Shipping</h3>
+
+            <p>Free delivery on all orders.</p>
+
+        </div>
+
+        <div class="feature">
+
+            <i class="fa-solid fa-shield"></i>
+
+            <h3>Secure Payment</h3>
+
+            <p>100% secure payment gateway.</p>
+
+        </div>
+
+        <div class="feature">
+
+            <i class="fa-solid fa-rotate-left"></i>
+
+            <h3>Easy Returns</h3>
+
+            <p>7-day easy return policy.</p>
+
+        </div>
+
+        <div class="feature">
+
+            <i class="fa-solid fa-headset"></i>
+
+            <h3>24 × 7 Support</h3>
+
+            <p>Always ready to help.</p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= NEWSLETTER ================= -->
+
+    <section class="newsletter">
+
+        <h2>Subscribe to our Newsletter</h2>
+
+        <p>Get exclusive offers directly in your inbox.</p>
+
+        <form>
+
+            <input
+                type="email"
+                placeholder="Enter your email">
+
+            <button type="submit">
+                Subscribe
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <h2>ShopNexa</h2>
+
+        <p>
+            Modern E-Commerce Website
+            built using HTML, CSS & JavaScript.
+        </p>
+
+        <div class="social-links">
+
+            <i class="fab fa-facebook"></i>
+
+            <i class="fab fa-instagram"></i>
+
+            <i class="fab fa-linkedin"></i>
+
+            <i class="fab fa-github"></i>
+
+        </div>
+
+        <p>
+            © 2026 ShopNexa.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <!-- Scroll Button -->
+
+    <button id="scrollTop">
+        ↑
+    </button>
+
+    <!-- JavaScript -->
+
+    <script src="js/data.js"></script>
+
+    <script src="js/main.js"></script>
+
+    <script src="js/slider.js"></script>
+
+</body>
+
+</html>

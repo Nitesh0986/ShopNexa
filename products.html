@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Products | ShopNexa</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/products.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                <a href="index.html">ShopNexa</a>
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="products.html" class="active">Products</a></li>
+
+                <li><a href="category.html">Categories</a></li>
+
+                <li><a href="about.html">About</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+            <div class="nav-icons">
+
+                <a href="search.html">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+
+                <a href="cart.html" class="cart-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span id="cartCount">0</span>
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= PAGE HEADER ================= -->
+
+    <section class="page-header">
+
+        <h1>Our Products</h1>
+
+        <p>Explore our latest collections.</p>
+
+    </section>
+
+    <!-- ================= FILTER ================= -->
+
+    <section class="filter-section">
+
+    <div class="filter-wrapper">
+
+        <div class="filter-heading">
+
+            <h2>Explore Products</h2>
+
+            <p>Find products by your favorite category.</p>
+            <p id="productCount">Showing 16 products</p>
+
+        </div>
+
+        <div class="filter-box">
+
+            <i class="fa-solid fa-filter"></i>
+
+            <select id="categoryFilter">
+
+                <option value="All">All Categories</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Fashion">Fashion</option>
+                <option value="Furniture">Furniture</option>
+                <option value="Accessories">Accessories</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="products">
+
+    <div
+        class="product-grid"
+        id="productContainer">
+    </div>
+
+</section>
+    <!-- ================= PRODUCTS ================= -->
+
+    <section class="products">
+
+        <div
+            class="product-grid"
+            id="productContainer">
+
+        </div>
+
+    </section>
+
+    <script src="js/data.js"></script>
+
+    <script src="js/products.js"></script>
+
+</body>
+
+</html>

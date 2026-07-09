@@ -1,0 +1,260 @@
+/* ==========================================================
+                    ShopNexa Responsive CSS
+========================================================== */
+
+/* ==========================
+        Large Laptop
+========================== */
+
+@media(max-width:1200px){
+
+.hero-left h1{
+
+    font-size:48px;
+
+}
+
+.hero{
+
+    gap:40px;
+
+}
+
+}
+
+/* ==========================
+        Tablet
+========================== */
+
+@media(max-width:992px){
+
+.navbar{
+
+    flex-direction:column;
+
+    height:auto;
+
+    padding:20px 0;
+
+}
+
+.nav-links{
+
+    margin:20px 0;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+}
+
+.hero{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.hero-left{
+
+    order:2;
+
+}
+
+.hero-right{
+
+    order:1;
+
+}
+
+.hero-buttons{
+
+    justify-content:center;
+
+}
+
+.hero-right img{
+
+    max-width:420px;
+
+}
+
+.category-container{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.features{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.newsletter form{
+
+    flex-direction:column;
+
+    border-radius:15px;
+
+}
+
+.newsletter input{
+
+    width:100%;
+
+}
+
+.newsletter button{
+
+    width:100%;
+
+}
+
+}
+
+/* ==========================
+        Mobile
+========================== */
+
+@media(max-width:768px){
+
+section{
+
+    padding:60px 20px;
+
+}
+
+.logo a{
+
+    font-size:28px;
+
+}
+
+.nav-links{
+
+    flex-direction:column;
+
+}
+
+.hero-left h1{
+
+    font-size:38px;
+
+}
+
+.hero-left p{
+
+    font-size:16px;
+
+}
+
+.hero-buttons{
+
+    flex-direction:column;
+
+}
+
+.btn-primary,
+.btn-secondary{
+
+    width:100%;
+
+}
+
+.category-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.features{
+
+    grid-template-columns:1fr;
+
+}
+
+.product-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.section-title h2{
+
+    font-size:32px;
+
+}
+
+.newsletter h2{
+
+    font-size:30px;
+
+}
+
+footer h2{
+
+    font-size:28px;
+
+}
+
+.social-links{
+
+    gap:15px;
+
+}
+
+}
+
+/* ==========================
+        Small Mobile
+========================== */
+
+@media(max-width:480px){
+
+.hero-left h1{
+
+    font-size:32px;
+
+}
+
+.hero-left span{
+
+    font-size:12px;
+
+}
+
+.hero-right img{
+
+    max-width:300px;
+
+}
+
+.newsletter input{
+
+    padding:15px;
+
+}
+
+.newsletter button{
+
+    padding:15px;
+
+}
+
+#scrollTop{
+
+    width:45px;
+
+    height:45px;
+
+    right:15px;
+
+    bottom:15px;
+
+}
+
+}

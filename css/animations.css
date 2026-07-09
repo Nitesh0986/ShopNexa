@@ -1,0 +1,270 @@
+/* ==========================================================
+                    ShopNexa Animations
+========================================================== */
+
+/* ==========================
+        Fade Left
+========================== */
+
+@keyframes fadeLeft{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(-80px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+/* ==========================
+        Fade Right
+========================== */
+
+@keyframes fadeRight{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(80px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+/* ==========================
+        Fade Up
+========================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================
+        Fade Down
+========================== */
+
+@keyframes fadeDown{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================
+        Zoom In
+========================== */
+
+@keyframes zoomIn{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.8);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+/* ==========================
+        Floating Image
+========================== */
+
+@keyframes floating{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-18px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+/* ==========================
+        Rotate Icon
+========================== */
+
+@keyframes rotateIcon{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/* ==========================
+        Pulse Button
+========================== */
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.08);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+/* ==========================
+        Hero Animation
+========================== */
+
+.hero-right img{
+
+    animation:floating 5s ease-in-out infinite;
+
+}
+
+/* ==========================
+        Product Cards
+========================== */
+
+.product-card{
+
+    animation:fadeUp .8s ease;
+
+}
+
+/* ==========================
+        Category Cards
+========================== */
+
+.category-card{
+
+    animation:zoomIn .8s ease;
+
+}
+
+/* ==========================
+        Feature Cards
+========================== */
+
+.feature{
+
+    animation:fadeUp 1s ease;
+
+}
+
+/* ==========================
+        Buttons
+========================== */
+
+.btn-primary:hover{
+
+    animation:pulse .5s ease;
+
+}
+
+/* ==========================
+        Icons
+========================== */
+
+.feature:hover i{
+
+    animation:rotateIcon .8s ease;
+
+}
+
+/* ==========================
+        Smooth Hover
+========================== */
+
+.product-card,
+.category-card,
+.feature,
+.social-links i,
+.btn-primary,
+.btn-secondary{
+
+    transition:all .3s ease;
+
+}
